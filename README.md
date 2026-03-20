@@ -8,19 +8,18 @@ Built on the excellent [Online 3D Viewer](https://github.com/kovacsv/Online3DVie
 
 ## Author
 
-**Amanpreet Bajwa** — 3D Environment Artist & Game Developer
+**Amanpreet Bajwa** - Sr Environment & Biome Artist and a Lucid Dreamer
 
 [![ArtStation](https://img.shields.io/badge/ArtStation-13AFF0?style=flat&logo=artstation&logoColor=white)](https://www.artstation.com/bajwa)
-[![GitHub](https://img.shields.io/badge/GitHub-24292e?style=flat&logo=github&logoColor=white)](https://github.com/7bajwa)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/7bajwa)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtube.com/@7bajwa)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://topmate.io/bajwa/1111529)
+[![Patreons](https://img.shields.io/badge/Patreon-Support-orange?logo=patreon)](https://www.patreon.com/7bajwa)
 
 ---
 
 ## Why
 
-Windows has a built-in 3D model viewer but is limiting. As an Environment artist and mentor working daily with multiple OBJ, FBX, GLB and other files, I needed something fast, double-click a file and it opens, done. The same way you open an image or play a video.
+Windows has a built-in 3D model viewer but is limiting. As an Environment artist and mentor aspiring artist. I work daily with multiple OBJ, FBX, GLB and other files, I needed something fast, double-click a file and it opens, done. The same way you open an image or play a video.
 
 I tried some other options like 3D world but that was again limiting for me. Online viewer is great but need to open the browser and upload the files. I didnt find any desktop build on main page (if there is already and I missed then send it my way).
 
