@@ -1,16 +1,29 @@
 # 3D Viewer Desktop
 
-> A native Windows desktop app to visualize and inspect 3D models — like VLC, but for 3D files.
+> A native Windows desktop app to visualize and inspect 3D models - like VLC,Irfan View but for 3D files.
 
 Built on the excellent [Online 3D Viewer](https://github.com/kovacsv/Online3DViewer) by [@kovacsv](https://github.com/kovacsv), wrapped in Electron to run fully offline on your PC. No browser, no upload, no internet required.
+![Start Page](3DViewerDesktop.jpg?raw=true)
+---
+
+## Author
+
+**Amanpreet Bajwa** — 3D Environment Artist & Game Developer
+
+[![ArtStation](https://img.shields.io/badge/ArtStation-13AFF0?style=flat&logo=artstation&logoColor=white)](https://www.artstation.com/bajwa)
+[![GitHub](https://img.shields.io/badge/GitHub-24292e?style=flat&logo=github&logoColor=white)](https://github.com/7bajwa)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/7bajwa)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtube.com/@7bajwa)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)]([https://topmate.io/bajwa/1111529])
 
 ---
 
 ## Why
 
-Windows has no built-in 3D model viewer. As a 3D environment artist working daily with OBJ, FBX, GLB and STEP files, I needed something fast — double-click a file, it opens, done. The same way you open an image or play a video.
+Windows has a built-in 3D model viewer but is limiting. As an Environment artist and mentor working daily with multiple OBJ, FBX, GLB and other files, I needed something fast, double-click a file and it opens, done. The same way you open an image or play a video.
 
-I came up with the idea and used [Claude](https://claude.ai) (Anthropic's AI) to guide the implementation — writing the Electron wrapper, debugging build errors, wiring file associations, and building the automated build script. Every error I hit, I pasted into the conversation. Every feature I wanted, I described it and we worked through it together.
+I tried some other options like 3D world but that was again limiting for me. Online viewer is great but need to open the browser and upload the files. I didnt find any desktop build on main page (if there is already and I missed then send it my way) 
+So I came up with the idea and used Anthropic's Claude to guide the implementation, writing the Electron wrapper, debugging build errors, wiring file associations, and building the automated build script. Every error I hit, I pasted into the conversation. Every feature I wanted, I described it and it gave me nice responses, Even this readme (Which I surely edited).
 
 ---
 
@@ -20,10 +33,9 @@ I came up with the idea and used [Claude](https://claude.ai) (Anthropic's AI) to
 - **Drag & drop** — drop any model directly onto the viewer window
 - **File associations** — register formats with Windows so double-clicking opens the app
 - **Installer + portable** — NSIS installer with directory chooser, or a portable `.exe` that needs no installation
-- **Auto-build script** — one `build.bat` pulls the latest upstream source and rebuilds everything
 - **Dark viewport by default** — no blinding white canvas on launch
-- **No cookie banners** — all web-app consent dialogs permanently suppressed
 - **Single instance** — opening a second file focuses the existing window instead of spawning a new one
+- **Coming Soon - Auto-build script** — one `build.bat` pulls the latest upstream source and rebuilds everything
 
 ---
 
@@ -35,54 +47,13 @@ Head to [Releases](../../releases) and grab the latest:
 |---|---|
 | `3D Viewer Setup x.x.x.exe` | Installer — registers file associations, adds to Start Menu |
 | `3D Viewer x.x.x.exe` | Portable — no installation, run from anywhere |
-
 > **Note:** Windows SmartScreen may show a warning on first run since the app is unsigned. Click **More info → Run anyway**.
 
 ---
 
-## Build It Yourself
+## Build It Yourself **Uploading Soon after cleanup**
 
-If you want to build from source — or stay up to date when Online 3D Viewer releases a new version — everything is automated in a single script.
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org) 18+
-- [Python 3](https://python.org)
-- [Git](https://git-scm.com)
-
-### Steps
-
-```
-1. Clone this repo
-2. Place build.bat, main.js, preload.js, package.json in the same folder
-3. Run build.bat
-```
-
-The script will:
-- Clone or pull the latest Online 3D Viewer source
-- Read the upstream version number automatically
-- Build the viewer website
-- Copy your custom Electron files in
-- Patch the version number to match upstream
-- Install Electron dependencies
-- Output both installer and portable `.exe` into `electron-app\dist\`
-
-To update when a new upstream version drops — just run `build.bat` again.
-
----
-
-## Folder Structure
-
-```
-root/
-├── build.bat          ← run this to build everything
-├── main.js            ← Electron main process
-├── preload.js         ← Electron preload
-├── package.json       ← app config and build settings
-├── o3dv-source/       ← created by build script (upstream source)
-└── electron-app/      ← created by build script (output)
-    └── dist/          ← your .exe files are here
-```
+If you want to build from source then everything is automated in a single script or Run simple commands manually. 
 
 ---
 
@@ -90,19 +61,8 @@ root/
 
 - **[Online 3D Viewer](https://github.com/kovacsv/Online3DViewer)** by [@kovacsv](https://github.com/kovacsv) — the viewer engine that powers everything
 - **[Electron](https://www.electronjs.org)** — desktop app framework
+- **[Creative Brain](artstation.com/bajwa)** who thought of the idea from pain to remove pain.
 - **[Claude](https://claude.ai)** by Anthropic — guided the entire implementation
-
----
-
-## Author
-
-**Amanpreet Bajwa** — 3D Environment Artist & Game Developer
-
-[![ArtStation](https://img.shields.io/badge/ArtStation-13AFF0?style=flat&logo=artstation&logoColor=white)](https://www.artstation.com/bajwa)
-[![GitHub](https://img.shields.io/badge/GitHub-24292e?style=flat&logo=github&logoColor=white)](https://github.com/7bajwa)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/bajwa)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtube.com/@bajwa)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/bajwa)
 
 ---
 
