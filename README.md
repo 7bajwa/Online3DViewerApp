@@ -29,13 +29,13 @@ So I came up with the idea and used Anthropic's Claude to guide the implementati
 
 ## Features
 
-- **18+ formats** — OBJ, FBX, GLB, GLTF, STL, DAE, 3DS, PLY, STEP, IGES, IFC, 3MF, WRL, OFF, BIM, BREP, AMF, 3DM
-- **Drag & drop** — drop any model directly onto the viewer window
-- **File associations** — register formats with Windows so double-clicking opens the app
-- **Installer + portable** — NSIS installer with directory chooser, or a portable `.exe` that needs no installation
-- **Dark viewport by default** — no blinding white canvas on launch
-- **Single instance** — opening a second file focuses the existing window instead of spawning a new one
-- **Coming Soon - Auto-build script** — one `build.bat` pulls the latest upstream source and rebuilds everything
+- **18+ formats** - OBJ, FBX, GLB, GLTF, STL, DAE, 3DS, PLY, STEP, IGES, IFC, 3MF, WRL, OFF, BIM, BREP, AMF, 3DM
+- **Drag & drop** - drop any model directly onto the viewer window
+- **File associations** - register formats with Windows so double-clicking opens the app
+- **Installer + portable** - NSIS installer with directory chooser, or a portable `.exe` that needs no installation
+- **Dark viewport by default** - no blinding white canvas on launch
+- **Single instance** - opening a second file focuses the existing window instead of spawning a new one
+- **Coming Soon - Auto-build script** - one `build.bat` pulls the latest upstream source and rebuilds everything
 
 ---
 
@@ -45,8 +45,8 @@ Head to [Releases](../../releases) and grab the latest:
 
 | File | Description |
 |---|---|
-| `3D Viewer Setup x.x.x.exe` | Installer — registers file associations, adds to Start Menu |
-| `3D Viewer x.x.x.exe` | Portable — no installation, run from anywhere |
+| `3D Viewer Setup x.x.x.exe` | Installer - registers file associations, adds to Start Menu |
+| `3D Viewer x.x.x.exe` | Portable - no installation, run from anywhere |
 > **Note:** Windows SmartScreen may show a warning on first run since the app is unsigned. Click **More info → Run anyway**.
 
 ---
@@ -59,10 +59,10 @@ If you want to build from source then everything is automated in a single script
 
 ## Credits
 
-- **[Online 3D Viewer](https://github.com/kovacsv/Online3DViewer)** by [@kovacsv](https://github.com/kovacsv) — the viewer engine that powers everything
-- **[Electron](https://www.electronjs.org)** — desktop app framework
+- **[Online 3D Viewer](https://github.com/kovacsv/Online3DViewer)** by [@kovacsv](https://github.com/kovacsv) - the viewer engine that powers everything
+- **[Electron](https://www.electronjs.org)** - desktop app framework
 - **[Creative Brain](artstation.com/bajwa)** who thought of the idea from pain to remove pain.
-- **[Claude](https://claude.ai)** by Anthropic — guided the entire implementation
+- **[Claude](https://claude.ai)** by Anthropic - guided the entire implementation
 
 ---
 
